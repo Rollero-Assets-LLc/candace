@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Multi-calendar appointment reader and Medi-Rite scheduling assistant with scheduled AI voice briefings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
